@@ -26,8 +26,7 @@ Cleaned and structured raw HR data for analysis.
 ### 🔹 2. Pivot Table Analysis
 Created pivot tables to explore performance trends by department, salary, and tenure.
 
-![PivotTable](pictures/pivot%20table.png)
-##### 
+![PivotTable](pictures/Pivot%20Table.png)
 *Figure 2: Pivot table showing performance by department and salary*
 
 
@@ -36,13 +35,13 @@ Created pivot tables to explore performance trends by department, salary, and te
 ### 🔹 3. Dashboard Creation
 Built a dynamic dashboard with slicers for filtering.
 
-![Dashboard](pictures/dashboard.png)
+![Dashboard](pictures/Dashboard.png)
 *Figure 3: Interactive dashboard summarizing employee performance by department, salary group, and tenure using slicers and visual charts*
 
 ---
 
 ### 🔹 4. Insight Extraction
-Key patterns were discovered, such as performance peaking with tenure and salary, and departmental inconsistencies.
+Key patterns were discovered, such as performance increasing with tenure and salary, and departmental inconsistencies.
 
 ---
 
@@ -55,4 +54,6 @@ Provided HR-focused recommendations based on data, including incentives and re-e
 ---
 
 ## ✅ Conclusion
-This Excel-based analysis offers actionable insights to optimize workforce performance, combining technical analysis with strategic HR thinking.
+This Excel-based analysis offers actionable insights to optimize workforce performance, combining technical analysis with strategic HR thinking. It also emphasizes the importance of aligning compensation, experience, and departmental support with employee performance. By addressing inconsistencies and leveraging high-performing clusters, the organization can build a stronger, more consistent workforce and improve overall productivity.
+
+
